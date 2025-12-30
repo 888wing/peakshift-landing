@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="53" viewBox="0 0 180 53">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="53" rx="8" fill="url(#bg)" stroke="#333" stroke-width="1"/>
+  <text x="90" y="20" font-family="system-ui, sans-serif" font-size="10" fill="#999" text-anchor="middle">Download on the</text>
+  <text x="90" y="38" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">App Store</text>
+</svg>

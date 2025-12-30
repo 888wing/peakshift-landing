@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="711" viewBox="0 0 400 711">
+  <defs>
+    <linearGradient id="bg4s" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2D1B4E"/>
+      <stop offset="100%" style="stop-color:#1A0A2E"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="711" fill="url(#bg4s)"/>
+  <!-- Boss indicator -->
+  <text x="200" y="60" font-family="monospace" font-size="14" fill="#FF1493" text-anchor="middle">BOSS BLIND</text>
+  <text x="200" y="100" font-family="monospace" font-size="28" fill="#FF1493" text-anchor="middle" filter="url(#glow)">THE WALL</text>
+  <!-- Challenge text -->
+  <rect x="50" y="130" width="300" height="60" rx="4" fill="rgba(255,20,147,0.2)" stroke="#FF1493" stroke-width="1"/>
+  <text x="200" y="165" font-family="monospace" font-size="12" fill="#FF1493" text-anchor="middle">Cards have +2 protection</text>
+  <!-- Pyramid with shields -->
+  <g transform="translate(200, 280)">
+    <rect x="-100" y="0" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#FF1493" stroke-width="2"/>
+    <circle cx="-80" cy="15" r="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+    <rect x="-20" y="0" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#FF1493" stroke-width="2"/>
+    <circle cx="0" cy="15" r="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+    <rect x="60" y="0" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#FF1493" stroke-width="2"/>
+    <circle cx="80" cy="15" r="10" fill="none" stroke="#FFD700" stroke-width="2"/>
+    <rect x="-60" y="70" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#00FFFF" stroke-width="2"/>
+    <rect x="20" y="70" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#00FFFF" stroke-width="2"/>
+    <rect x="-20" y="140" width="40" height="56" rx="4" fill="#2A1B3D" stroke="#FFD700" stroke-width="2"/>
+  </g>
+  <!-- Active card -->
+  <rect x="160" y="550" width="80" height="112" rx="8" fill="#2A1B3D" stroke="#00FFFF" stroke-width="3"/>
+  <text x="200" y="610" font-family="monospace" font-size="24" fill="#00FFFF" text-anchor="middle">5</text>
+  <!-- Label -->
+  <text x="200" y="690" font-family="monospace" font-size="14" fill="#666" text-anchor="middle">BOSS BLIND</text>
+</svg>

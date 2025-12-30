@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PeakShift: Overdrive - A cyberpunk roguelike solitaire game. Match cards, build streaks, and dominate the neon-lit battlefield.">
+  <meta name="keywords" content="solitaire, roguelike, card game, mobile game, synthwave, cyberpunk">
+  <meta name="theme-color" content="#0A0612">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="PeakShift: Overdrive">
+  <meta property="og:description" content="Roguelike Solitaire with Synthwave Aesthetics. Match. Streak. Dominate.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PeakShift: Overdrive">
+  <meta name="twitter:description" content="Roguelike Solitaire with Synthwave Aesthetics">
+
+  <title>PeakShift: Overdrive - Roguelike Solitaire</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+  <!-- CRT Overlay -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo neon-text">PEAKSHIFT</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#gameplay">Gameplay</a>
+        <a href="#download">Download</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#features">Features</a>
+    <a href="#gameplay">Gameplay</a>
+    <a href="#download">Download</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content container">
+      <div class="hero-logo">
+        <h1 class="neon-text">PEAKSHIFT</h1>
+        <span class="hero-subtitle neon-text-magenta">OVERDRIVE</span>
+      </div>
+      <p class="hero-tagline">MATCH. STREAK. DOMINATE.</p>
+
+      <!-- Floating Cards -->
+      <div class="floating-cards" aria-hidden="true">
+        <div class="floating-card float" data-parallax="0.3">
+          <div class="card-visual">A<span class="suit hearts">&hearts;</span></div>
+        </div>
+        <div class="floating-card float float-delay-1" data-parallax="0.5">
+          <div class="card-visual">K<span class="suit spades">&spades;</span></div>
+        </div>
+        <div class="floating-card float float-delay-2" data-parallax="0.4">
+          <div class="card-visual">Q<span class="suit diamonds">&diams;</span></div>
+        </div>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="store-badges">
+        <a href="#" class="store-badge" aria-label="Download on App Store">
+          <img src="assets/images/app-store-badge.svg" alt="Download on the App Store" width="180" height="53">
+        </a>
+        <a href="#" class="store-badge" aria-label="Get it on Google Play">
+          <img src="assets/images/google-play-badge.svg" alt="Get it on Google Play" width="180" height="53">
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="neon-text-magenta">FEATURES</h2>
+        <p>Master the art of strategic solitaire</p>
+      </div>
+
+      <div class="grid grid-4 stagger">
+        <!-- Feature 1: Strategic Solitaire -->
+        <div class="feature-card" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-icon">&#9824;</div>
+              <h3>Strategic Solitaire</h3>
+              <p>Classic ±1 rank matching</p>
+            </div>
+            <div class="card-back">
+              <h3>Deep Strategy</h3>
+              <p>Clear pyramids by matching cards within ±1 rank. Every move counts in your quest for the perfect run.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2: Roguelike Progression -->
+        <div class="feature-card" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-icon">&#9733;</div>
+              <h3>Roguelike Progression</h3>
+              <p>Mods & Hacks system</p>
+            </div>
+            <div class="card-back">
+              <h3>Build Your Power</h3>
+              <p>Collect Mods for passive bonuses and Hacks for powerful abilities. Each run is unique.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3: Streak Multiplier -->
+        <div class="feature-card" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-icon">&#10006;</div>
+              <h3>Streak Multiplier</h3>
+              <p>Chain matches for big scores</p>
+            </div>
+            <div class="card-back">
+              <h3>Risk vs Reward</h3>
+              <p>Build massive streaks for exponential score multipliers. But break the chain and start over!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 4: Synthwave Aesthetics -->
+        <div class="feature-card" tabindex="0">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-icon">&#9889;</div>
+              <h3>Synthwave Style</h3>
+              <p>Neon-soaked visuals</p>
+            </div>
+            <div class="card-back">
+              <h3>Pure Aesthetics</h3>
+              <p>CRT effects, pixel art, and pulsing synthwave beats. Experience gaming with 80s cyberpunk flair.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gameplay Section -->
+  <section class="gameplay" id="gameplay">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="neon-text">GAMEPLAY</h2>
+        <p>See the action in motion</p>
+      </div>
+
+      <div class="carousel" role="region" aria-label="Screenshot carousel">
+        <div class="carousel-track">
+          <div class="carousel-slide">
+            <img src="assets/images/screenshot-1.svg" alt="Main gameplay showing pyramid cards and active card">
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/images/screenshot-2.svg" alt="Shop interface with Mods and Hacks">
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/images/screenshot-3.svg" alt="Mod selection screen">
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/images/screenshot-4.svg" alt="Boss blind challenge">
+          </div>
+        </div>
+
+        <button class="carousel-arrow prev" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <button class="carousel-arrow next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+
+        <div class="carousel-nav" role="tablist">
+          <button class="carousel-dot active" role="tab" aria-label="Slide 1" aria-selected="true"></button>
+          <button class="carousel-dot" role="tab" aria-label="Slide 2" aria-selected="false"></button>
+          <button class="carousel-dot" role="tab" aria-label="Slide 3" aria-selected="false"></button>
+          <button class="carousel-dot" role="tab" aria-label="Slide 4" aria-selected="false"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download CTA Section -->
+  <section class="download gradient-section" id="download">
+    <div class="container">
+      <div class="download-content text-center">
+        <h2 class="neon-text-gold">DOWNLOAD NOW</h2>
+        <p class="download-subtitle">Free to Play &bull; No Pay-to-Win</p>
+
+        <div class="store-badges">
+          <a href="#" class="store-badge" aria-label="Download on App Store">
+            <img src="assets/images/app-store-badge.svg" alt="Download on the App Store" width="200" height="60">
+          </a>
+          <a href="#" class="store-badge" aria-label="Get it on Google Play">
+            <img src="assets/images/google-play-badge.svg" alt="Get it on Google Play" width="200" height="60">
+          </a>
+        </div>
+
+        <p class="download-note">
+          <span class="neon-text">PRO</span> upgrade removes all ads. One-time purchase, lifetime access.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="mailto:support@peakshift.game">Support</a>
+          <a href="mailto:contact@peakshift.game">Contact</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" aria-label="Follow on Twitter/X">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Join Discord">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-badge">Made with Flame & Flutter</div>
+      </div>
+
+      <p class="footer-copyright text-center">
+        &copy; 2025 PeakShift: Overdrive. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+# PeakShift: Overdrive - Cloudflare Pages Configuration
+# Deploy with: npx wrangler pages deploy . --project-name=peakshift
+
+name = "peakshift-landing"
+compatibility_date = "2024-01-01"
+
+# Pages configuration
+# Note: For Cloudflare Pages, most configuration is done in the dashboard
+# This file is for reference and local development with wrangler pages dev
+
+[site]
+bucket = "./"
+
+# Environment variables (set in Cloudflare dashboard for production)
+# [vars]
+# ENVIRONMENT = "production"
+
+# Custom domain configuration (set in Cloudflare dashboard)
+# routes = [
+#   { pattern = "peakshift.game/*", zone_name = "peakshift.game" }
+# ]
